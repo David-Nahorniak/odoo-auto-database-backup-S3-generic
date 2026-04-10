@@ -8,13 +8,9 @@ Automatic Database Backup to Local Server, Remote Server, Google Drive, Dropbox,
 
 This is a **fork** of the original module by [Cybrosys Technologies](https://www.cybrosys.com/):
 
-- **Original repository:** <https://github.com/CybrozyTech/auto_database_backup>
+- **Original module:** <https://apps.odoo.com/apps/modules/18.0/auto_database_backup>
 - **Original author:** Cybrosys Techno Solutions (odoo@cybrosys.com)
 - **Original license:** LGPL-3
-
-All original code is copyright © Cybrosys Technologies Pvt. Ltd. and is used under the terms of the GNU Lesser General Public License v3.
-
-Modifications made in this fork are also licensed under LGPL-3.
 
 ## What's Changed
 
